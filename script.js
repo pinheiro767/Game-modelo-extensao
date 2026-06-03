@@ -1,0 +1,1 @@
+function iniciarJogo(){alert('Jogo iniciado! Personalize o conteúdo neuroanatômico no script.js');}
